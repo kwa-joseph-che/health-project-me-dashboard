@@ -1,0 +1,12 @@
+indicator_id,intervention_area,indicator_name,unit,annual_reference_target_per_facility,monthly_reference_target_per_facility
+I01,Maternal and Child Health,Pregnant women receiving at least 4 ANC contacts,Women,1200,100.0
+I02,Maternal and Child Health,Deliveries attended by skilled personnel,Deliveries,900,75.0
+I03,Maternal and Child Health,Children fully immunised,Children,850,70.8
+I04,Malaria Prevention and Control,People reached with malaria prevention messages,People,1800,150.0
+I05,Malaria Prevention and Control,Households receiving insecticide-treated nets,Households,700,58.3
+I06,HIV Prevention and Awareness,People tested for HIV,People,1000,83.3
+I07,HIV Prevention and Awareness,People reached with HIV awareness messages,People,1600,133.3
+I08,Community Health Worker Capacity Building,Community health workers trained,CHWs,35,2.9
+I09,Community Health Worker Capacity Building,Community visits conducted,Visits,180,15.0
+I10,"Water, Sanitation and Hygiene",Households reached with hygiene education,Households,900,75.0
+I11,"Water, Sanitation and Hygiene",Communities conducting sanitation campaigns,Communities,18,1.5

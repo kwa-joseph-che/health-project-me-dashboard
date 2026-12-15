@@ -1,0 +1,27 @@
+facility_id,facility_name,district_id,facility_type,ownership,catchment_population
+F001,Bamenda Urban Health Centre,D01,Health Centre,Faith-based,13051
+F002,Nkwen Integrated Health Centre,D01,Health Centre,Public,15467
+F003,Mankon District Hospital,D01,District Hospital,Faith-based,16198
+F004,Mile 4 Health Centre,D01,Health Centre,Faith-based,5529
+F005,Bafut District Hospital,D01,District Hospital,Public,17344
+F006,Njinteh Health Centre,D02,Health Centre,Private,8125
+F007,Bafut Catholic Health Centre,D02,Health Centre,Faith-based,21969
+F008,Bambili Health Centre,D02,Health Centre,Faith-based,20551
+F009,Tubah District Hospital,D02,District Hospital,Public,26179
+F010,Bamessing Health Centre,D02,Health Centre,Faith-based,22001
+F011,Santa District Hospital,D03,District Hospital,Public,13116
+F012,Akum Health Centre,D03,Health Centre,Private,27236
+F013,Mbei Health Centre,D03,Health Centre,Faith-based,14154
+F014,Mbengwi District Hospital,D03,District Hospital,Faith-based,12156
+F015,Njindom Health Centre,D03,Health Centre,Public,25780
+F016,Moghamo Health Centre,D04,Health Centre,Public,13205
+F017,Batibo District Hospital,D04,District Hospital,Faith-based,6294
+F018,Etchialem Health Centre,D04,Health Centre,Public,15534
+F019,Kumbo Road Health Centre,D04,Health Centre,Faith-based,23198
+F020,Ntarikon Health Centre,D04,Health Centre,Faith-based,8952
+F021,Nkwen Catholic Hospital,D05,Health Centre,Faith-based,15379
+F022,Bamenda Regional Hospital,D05,District Hospital,Public,7553
+F023,Foncha Street Clinic,D05,Health Centre,Private,20632
+F024,Alakuma Health Centre,D05,Health Centre,Faith-based,15679
+F025,Mankon Catholic Health Centre,D05,Health Centre,Faith-based,12259
+F026,Bamendankwe Health Centre,D06,Health Centre,Public,9832
