@@ -1,0 +1,18 @@
+{
+  "synthetic_data": true,
+  "seed": 42,
+  "period": "2024-01 to 2026-12",
+  "generation_counts": {
+    "facilities": 26,
+    "districts": 6,
+    "indicators": 11,
+    "indicator_results": 10308,
+    "activities": 3341,
+    "budgets": 4680
+  },
+  "cleaned_counts": {
+    "indicator_results_clean": 10234,
+    "activities_clean": 3333,
+    "budgets_clean": 4670
+  }
+}
